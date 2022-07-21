@@ -29,10 +29,18 @@ The files that interest us the most are:
 
 ***
 ### Unicycler (Hybrid)
+For direct hybrid assembly we used [Unicycler](https://github.com/rrwick/Unicycler) 0.5.0. However, is important to know that this assembler first generates an assembly with Illumina and then adds Nanopore reads: _Unicycler is not completely out-of-date, as it is still (in my opinion) the best tool for short-read-first hybrid assembly of bacterial genomes. But I think it should only be used for hybrid assembly when long-read-first is not an option – i.e. when long-read depth is low. I also think that Unicycler is good for short-read-only bacterial genomes, as it produces cleaner assembly graphs than SPAdes alone._ (extracted from [Unicycler](https://github.com/rrwick/Unicycler))
 
+A script example could be as follows:
 
+`unicycler -1 ./illumina/MC-2-37_R1.fastq.gz -2 ./illumina/MC-2-37_R2.fastq.gz -l ./barcode01/barcode01.fastq --mode normal -o unicycler_barcode01_norm -t 10`
 
-
+* `-1` indicates the path to R1 reads (can be compressed)
+* `-2` indicates the path to R2 reads (can be compressed)
+* `-l` indicates the path to long reads
+* `--mode` indicates in which mode you want Unicycler to work. It can be `conservative`, `normal`, or `bold`
+* `-o` indicates the output path
+* `-t` indicates the number of threads/cpus for the process
 
 
 
