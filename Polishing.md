@@ -36,7 +36,7 @@ Once we have aligned the Illumina reads and we have two sam files, we can perfor
 * First, we give the path to the assembly
 * Then, the paths for both sam files
 
-### Other approaches
+### Other (failed) approaches
 We decided to follow the approach of BWA + Polypolish after trying other workflows that failed due to technical problems (_try them in Andrea's linux_):
 * [Minimap2](https://github.com/lh3/minimap2) 2.24 + [Racon](https://github.com/isovic/racon) 1.5.0
 * [Bowtie2](https://github.com/BenLangmead/bowtie2) 2.4.5 + [Pilon](https://github.com/broadinstitute/pilon) 1.24
