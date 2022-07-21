@@ -1,4 +1,4 @@
-### Flye
+### Flye (Nanopore only)
 Assembly using Nanopore's FastQ reads was performed using [Flye](https://github.com/fenderglass/Flye) 2.9. Example script:
 
 `flye --nano-hq ./barcode01/barcode01.fastq -g 4.6g -o ./barcode01/flye_barcode01 -t 16`
@@ -18,6 +18,7 @@ In some cases we had to modify further the script to get better assemblies, for 
 
 Modifying these flags we try to create more contiguous assemblies
 
+***
 ### Flye output
 <img width="98" alt="Captura de pantalla 2022-07-21 143954" src="https://user-images.githubusercontent.com/40569547/180215482-c8c11662-3689-46f3-8e88-d7b6c3de0d5e.png">
 
@@ -26,7 +27,8 @@ The files that interest us the most are:
 * `assembly_graph.gfa` which includes the contigs and the information about its circularity/nodes/edges, and can be visualized in [Bandage](https://rrwick.github.io/Bandage/)
 * `assembly_info.txt`which includes the information about the length, coverage, circularity, and other information of the contigs
 
-
+***
+### Unicycler (Hybrid)
 
 
 
