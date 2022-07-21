@@ -63,3 +63,6 @@ barcode09 | 21-738 | K.   pneumoniae
 </body>
 
 </html>
+
+The workflow that we will be explaining is the one showed in the following figure:
+<img width="739" alt="workflow" src="https://user-images.githubusercontent.com/40569547/180217771-6d12a04f-74c4-4ec6-bdeb-83686891c490.png">
