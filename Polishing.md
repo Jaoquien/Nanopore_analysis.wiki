@@ -1,0 +1,1 @@
+The first round of polishing consisted of a polishing step using [Medaka](https://github.com/nanoporetech/medaka) 1.6.1 (linux Andrea)
