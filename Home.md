@@ -2,7 +2,7 @@
 
 In this wiki we will include the scripts used to analyse the first ever run of Nanopore performed by **Andrea Vergara**, **Elisa Rubio**, and **Joaquim Viñes** in the Departament de Microbiologia of the Hospital Clínic de Barcelona
 
-The run included 9 samples. The library was prepared using the Rapid Barcoding Kit, barcoding was performed with the first 9 barcodes. Library was loaded in a r9.4.1 Flow Cell and sequenced in a Mk1C, with live basecalling and demultiplexing by Guppy for Mk1C 6.1.5.
+The run included 9 samples. The library was prepared using the **Rapid Barcoding Kit**, barcoding was performed with the first 9 barcodes. Library was loaded in a **r9.4.1 Flow Cell** and sequenced in a **Mk1C**, with live basecalling and demultiplexing by **Guppy for Mk1C 6.1.5**.
 
 <html xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
